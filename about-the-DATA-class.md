@@ -1,7 +1,10 @@
 * the main purpose of objects in this class is to **store** data values
 * there are also some _simple methods_ to create a value, display a value and also to return a value
+* usually several objects (of class DATA) will be created and stored in an array to allow a list of items to be used in a program
 
 code
+
+***
 
     import java.util.Random;    
     import javax.swing.JOptionPane; 
@@ -45,3 +48,10 @@ This input validation method prompts the user to enter a number, the conditional
 * It returns a String containing the text typed by the user.
 * Integer.parseInt( ) converts a String value to a twos-complement integer value.  
 
+
+***
+    public int getData()    {
+        return randomNumber;
+    }
+
+This is a function method since it returns a value. It is a typical get method which returns the current value of the object's data when requested. Usually an object of another class (ALGORITHM for example) requests the value. Note that the type of the method matches the type of the value being returned.
