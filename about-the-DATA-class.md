@@ -40,6 +40,8 @@ This method calls the nextInt method in randomGenerator which returns a random v
             randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Error, enter a number ;"));
         }
     }
-This input validation method prompts the user to enter a number, the conditional loop tests whether the number is out of range. If so an error message is displayed and the user must re-key the value. The code converts the type of the user data from String to integer since randomNumber is an int.
-JOptionPane.showInputDialog("Enter a number ;") displays a dialog box with a text box, an OK button and a cancel button. It returns a String containing the text typed by the user.
-Integer.parseInt( ) converts a String value to a twos-complement integer value.
+This input validation method prompts the user to enter a number, the conditional loop tests whether the number is out of range. If so an error message is displayed and the user must re-key the value. The code converts the type of the user data from String to integer since randomNumber is an int.  
+* JOptionPane.showInputDialog("Enter a number ;") displays a dialog box with a text box, an OK button and a cancel button. 
+* It returns a String containing the text typed by the user.
+* Integer.parseInt( ) converts a String value to a twos-complement integer value.  
+
