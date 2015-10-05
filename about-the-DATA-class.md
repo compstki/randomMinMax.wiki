@@ -10,3 +10,7 @@ Programmers can link ready-made modules to their own programs, this allows extra
 java.util.random helps with random numbers
 import javax.swing.JOptionPane helps with user interface features such as dialog boxes.
 
+    public class DATA {
+    
+    }
+This code names the class and marks the start and end of the definition. All other code is contained inside the curly brackets { }.
