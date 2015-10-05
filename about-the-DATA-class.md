@@ -1,44 +1,43 @@
 code
-`// include add-on module libraries`
-`import java.util.Random;`
-`import javax.swing.JOptionPane;    `
 
-`public class DATA {`
-    `// randomGenerator can "make" random numbers`
-    `private Random randomGenerator = new Random();`
-    `// random number will store an actual random number made by the randomGenerator`
-    `private int randomNumber;`
+`// include add-on module libraries
+import java.util.Random;
+import javax.swing.JOptionPane;    
 
-    `public DATA() {`
-        `// two alternative ways to set up a value, random number or keybaord entry`
-        `// makeData();`
-        `// enterData();`
-    `}`
+public class DATA {
+    // randomGenerator can "make" random numbers
+    private Random randomGenerator = new Random();
+    // random number will store an actual random number made by the randomGenerator
+    private int randomNumber;
 
-    `public void makeData()    {`
-        `// make a new random number and store it`
-        `randomNumber = randomGenerator.nextInt(100);`
-    `}`
+    public DATA() {
+        // two alternative ways to set up a value, random number or keybaord entry
+        // makeData();
+        // enterData();
+    }
 
-    `public void enterData() {`
-        `// use inpupt validation to enter a value 0-100`
-        `randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Enter a number ;"));`
-        `while ((randomNumber < 0) || (randomNumber > 100)) {`
-            `randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Error, enter a number ;"));`
-        `}`
-    `}`
+    public void makeData()    {
+        // make a new random number and store it
+        randomNumber = randomGenerator.nextInt(100);
+    }
 
-    `// allow another object to ask for the current value`
-    `public int getData()    {`
-        `return randomNumber;`
-    `}`
+    public void enterData() {
+        // use inpupt validation to enter a value 0-100
+        randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Enter a number ;"));
+        while ((randomNumber < 0) || (randomNumber > 100)) {
+            randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Error, enter a number ;"));
+        }
+    }
 
-    `// display current value on screen`
-    `public void displayData()    {`
-        `System.out.print(randomNumber);`
-    `}`
+    // allow another object to ask for the current value
+    public int getData()    {
+        return randomNumber;
+    }
 
-`}`
+    // display current value on screen
+    public void displayData()    {
+        System.out.print(randomNumber);
+    }
 
-
-***
+}
+`
