@@ -17,5 +17,6 @@ This code names the class and marks the start and end of the definition. All oth
 
     private Random randomGenerator = new Random();
 * declare an object which can make random number values
+
     private int randomNumber;
 * declare an integer variable _randomNumber_ to store a random number
