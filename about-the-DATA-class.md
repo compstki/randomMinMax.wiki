@@ -20,3 +20,13 @@ This code names the class and marks the start and end of the definition. All oth
 
 * declare an object which can make random number values
 * declare an integer variable _randomNumber_ to store a random number
+
+
+    public DATA() {
+        // two alternative ways to set up a value, random number or keyboard entry
+        // makeData();
+        // enterData();
+    }
+
+The constructor method is used whenever a new DATA() call is made. The constructor has the same name as the class.
+This constructor has two (commented out) calls to other methods inside the DATA class. makeData will use a random number generator while enterData will ask the user to enter values via the keyboard. Only one should be uncommented at a time. They provide alternatives for demonstration purposes.
