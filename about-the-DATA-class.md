@@ -21,8 +21,10 @@ This code names the class and marks the start and end of the definition. All oth
     private Random randomGenerator = new Random();
     private int randomNumber;
 
-declare an object which can make random number values  
-declare an integer variable _randomNumber_ to store a random number  
+* declare an object which can make random number values  
+* declare an integer variable _randomNumber_ to store a random number, this is the key data value for the DATA object.
+
+***
 
     public DATA() {
     makeData();
