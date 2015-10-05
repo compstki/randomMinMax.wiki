@@ -18,8 +18,8 @@ This code names the class and marks the start and end of the definition. All oth
     private Random randomGenerator = new Random();
     private int randomNumber;
 
-* declare an object which can make random number values
-* declare an integer variable _randomNumber_ to store a random number
+declare an object which can make random number values  
+declare an integer variable _randomNumber_ to store a random number  
 
     public DATA() {
     makeData();
@@ -32,3 +32,12 @@ This constructor has two (commented out) calls to other methods inside the DATA 
     public void makeData()    {
         randomNumber = randomGenerator.nextInt(100);
     }
+This method calls the nextInt method in randomGenerator which returns a random value in the range 0-99  
+
+    public void enterData() {
+        randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Enter a number ;"));
+        while ((randomNumber < 0) || (randomNumber > 100)) {
+            randomNumber = Integer.parseInt(JOptionPane.showInputDialog("Error, enter a number ;"));
+        }
+    }
+This input validation method prompts the user to enter a number, the conditional loop tests whether the number is out of range. If so an error message is displayed and the user must re-key the value.
