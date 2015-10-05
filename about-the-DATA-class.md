@@ -3,5 +3,10 @@
 
 code
 
-`    import java.util.Random;    
-     import javax.swing.JOptionPane; `
+    import java.util.Random;    
+    import javax.swing.JOptionPane; 
+These are two module libraries, a module library is pre-written, pre-tested and pre-compiled code.
+Programmers can link ready-made modules to their own programs, this allows extra features without extra work.
+java.util.random helps with random numbers
+import javax.swing.JOptionPane helps with user interface features such as dialog boxes.
+
