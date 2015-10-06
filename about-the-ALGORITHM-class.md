@@ -17,9 +17,10 @@
     private DATA[] dataList;
 
 ### constructor  
-> The _constructor method_ is used when a new ALGORITHM object is made.
+> The _constructor method_ is used when a new ALGORITHM object is made.  
 > A 20 element array is assigned to the variable _dataList_.  
-> Each element has the type _DATA_. 
+> Each element has the type _DATA_.  
+
     public ALGORITHM()  {
         // set the size of the array
         dataList = new DATA[20];
@@ -32,6 +33,9 @@
 >> `i < 20;` sets the limit for the loop, it checks that the index has not yet reached the limit each time.  
 >> `i++` increments or adds 1 to the index at the start of each new loop.  
 >> all steps within the `{ }` are executed each repeat of the loop.  
+> `dataList[i] = new DATA();` creates a new DATA object and stores (assigns) it in the dataList array at the position identified by the value of i (index).  
+>> `dataList[i]` refers to the array at the position indexed by i, i increases by 1 on each loop so a different object is used each time.  
+>> `new DATA()` calls the constructor of the DATA class and returns a new DATA object
 
     public void setUpDataList()  {
         // loop for each item in the array
