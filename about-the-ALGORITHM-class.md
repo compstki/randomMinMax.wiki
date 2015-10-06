@@ -1,23 +1,37 @@
-Purpose
-> The purpose.  
+## Purpose  
+> The ALGORITHM class implements the **find minimum** _standard algorithm_.  
+> It uses an array of DATA class objects to store a list of number values.  
+
+### the class  
+> All properties and methods are contained within the class block.  
 
     public class ALGORITHM  {
-
+    
     }
 
 ### dataList property
-> declare an array which can store DATA objects  
+> Declare an _array variable_ which can store _DATA_ objects.  
+> _dataList_ is the name of the _variable_.  
+> Each element or item will be a _DATA_ object, the **[ ]** means that there will be multiple objects.
 
     private DATA[] dataList;
 
 ### constructor  
+> The _constructor method_ is used when a new ALGORITHM object is made.
+> A 20 element array is assigned to the variable _dataList_.  
+> Each element has the type _DATA_. 
     public ALGORITHM()  {
         // set the size of the array
         dataList = new DATA[20];
     }
 
 ### setUpDataList  
-> populate the array with DATA objects  
+> populate the array with DATA objects.  
+> `for (int i=0; i<20; i++) { }` sets up a fixed loop (unconditional loop) to repeat 20 times (0-19).  
+>> `int i = 0;` defines an integer i (index) starting at 0.  
+>> `i < 20;` sets the limit for the loop, it checks that the index has not yet reached the limit each time.  
+>> `i++` increments or adds 1 to the index at the start of each new loop.  
+>> all steps within the `{ }` are executed each repeat of the loop.  
 
     public void setUpDataList()  {
         // loop for each item in the array
