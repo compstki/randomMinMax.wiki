@@ -62,8 +62,8 @@
 >>> `dataList[i]` refers to the DATA object stored in the array element indexed by i.  
 >>> `.getData()` calls the getData method in the DATA object, it is a function and returns the value.  
 
->> `dataList[minDataPosition].getData()` calls the getData method of the DATA object in the array element at the minDataPosition to return the value.  
->>> dataList[minDataPosition] refers to the DATA object with the lowest value so far by using the minDataPosition variable.  
+>> `dataList[minDataPosition].getData()` calls the getData method of the DATA object in the array element at the `minDataPosition` to return the value.  
+>>> `dataList[minDataPosition]` refers to the DATA object with the lowest value so far by using the `minDataPosition` variable.  
 
 > `minDataPosition = i` update the position of the DATA object with the lowest value to the current index.  
 > `System.out.print("Position is:" + minDataPosition + " , Value is:");` displays the position as part of a result.  
