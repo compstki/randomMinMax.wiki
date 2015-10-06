@@ -47,19 +47,29 @@
     }
 
 ### findMinData   
-> standard algorithm to find largest value, tracking POSITION of value  
-> `public void findMinData()` defines the name of the method, 
-> `void` means that this method will not return a value and so is not a function.  
-> int minDataPosition = 0 sets the first array element as the presumed best (minimum) value.  
-> for (int i=1; i<20; i++) { } sets up the loop to index each element from the second [1] to the last [19].  
-> if (dataList[i].getData() < dataList[minDataPosition].getData()) { } compares the value of the next DATA object in the array is lower than the lowest value so far.  
->> dataList[i].getData() calls the getData method of the DATA object in the array element at the current index position to return the value.  
->> dataList[minDataPosition].getData() calls the getData method of the DATA object in the array element at the minDataPosition to return the value.  
+* A standard algorithm to find smallest value in the list,  
+* This version tracks the POSITION of smallest value rather than updating the smallest value itself.  
 
-> minDataPosition = i update the position of the DATA object with the lowest value to the current index.  
-> System.out.print("Position is:" + minDataPosition + " , Value is:"); displays the position as part of a result.  
-> dataList[minDataPosition].displayData(); calls the displayData method in the DATA object with the lowest value.
-> System.out.println(); displays a final new line.  
+> `public void findMinData() { }` defines the name of the method, the algorithm instructions are within the { }.  
+>> (`void` means that this method will not return a value and so is not a function).  
+
+> `int minDataPosition = 0` sets the first array element as the presumed best (minimum) value.  
+>> `minDataPosition` will track the **position** in the array of the DATA object with the lowest value so far.  
+
+> `for (int i=1; i<20; i++) { }` sets up the loop to index each element from the second [1] to the last [19].  
+> `if (dataList[i].getData() < dataList[minDataPosition].getData()) { }` compares the value of the next DATA object in the array is lower than the lowest value so far.  
+>> `dataList[i].getData()` calls the getData method of the DATA object in the array element at the current index position to return the value.  
+>>> `dataList[i]` refers to the DATA object stored in the array element indexed by i.  
+>>> `.getData()` calls the getData method in the DATA object, it is a function and returns the value.  
+
+>> `dataList[minDataPosition].getData()` calls the getData method of the DATA object in the array element at the minDataPosition to return the value.  
+>>> dataList[minDataPosition] refers to the DATA object with the lowest value so far by using the minDataPosition variable.  
+
+> `minDataPosition = i` update the position of the DATA object with the lowest value to the current index.  
+> `System.out.print("Position is:" + minDataPosition + " , Value is:");` displays the position as part of a result.  
+> `dataList[minDataPosition].displayData();` calls the displayData method in the DATA object with the lowest value.
+> `System.out.println();` displays a final new line.  
+
     public void findMinData()  {
         int minDataPosition = 0;
         for (int i=1; i<20; i++) {
