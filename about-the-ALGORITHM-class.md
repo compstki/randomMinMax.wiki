@@ -1,6 +1,6 @@
 ## Purpose  
-> The ALGORITHM class implements the **find minimum** _standard algorithm_.  
-> It uses an array of DATA class objects to store a list of number values.  
+* The ALGORITHM class implements the **find minimum** _standard algorithm_.  
+* It uses an array of DATA class objects to store a list of number values.  
 
 ### the class  
 > All properties and methods are contained within the class block.  
