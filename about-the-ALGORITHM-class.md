@@ -20,6 +20,7 @@
 > The _constructor method_ is used when a new ALGORITHM object is made.  
 > A 20 element array is assigned to the variable `dataList`.  
 > Each element has the type `DATA`.  
+> Note: the elements will be **empty** at this point as no `new DATA` objects have been created yet.
 
     public ALGORITHM()  {
         // set the size of the array
